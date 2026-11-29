@@ -15,7 +15,7 @@
 
 ## Sobre mim
 
-<img align="right" src="assets/coding.gif" width="43%" alt="Animação em pixel art de uma estudante programando ao lado de suas duas bulldogs francesas">
+<img align="right" src="./assets/coding.gif" width="350" alt="Minha animação personalizada">
 
 Sou estudante de Ciência da Computação na CESAR School e tenho interesse em Ciência de Dados, Inteligência Artificial e Desenvolvimento de Software.
 
