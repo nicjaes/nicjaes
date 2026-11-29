@@ -15,7 +15,7 @@
 
 ## Sobre mim
 
-<img align="right" src="./assets/coding.gif" width="350" alt="Minha animação personalizada">
+<img align="right" src="coding.gif" width="350" alt="Minha animação personalizada">
 
 Sou estudante de Ciência da Computação na CESAR School e tenho interesse em Ciência de Dados, Inteligência Artificial e Desenvolvimento de Software.
 
