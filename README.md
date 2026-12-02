@@ -53,7 +53,7 @@ Este GitHub reúne meus projetos, estudos e um pouco da minha evolução como de
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/nicjaes?tab=repositories&amp;q=SentinelaLog">SentinelaLog</a></strong>
+      <strong><a href="[https://github.com/mariaclarafreiitas/SentinelaLog]">SentinelaLog</a></strong>
       <p>Monitor de acessos e detecção de anomalias no uso de computadores de um laboratório de informática.</p>
       <sub>Python</sub>
     </td>
