@@ -65,8 +65,6 @@ Este GitHub reúne meus projetos, estudos e um pouco da minha evolução como de
   </tr>
 </table>
 
-<!-- Substitua a busca do SentinelaLog pelo link direto do projeto e adicione o link do portfólio quando confirmado. -->
-
 ## Atividade no GitHub
 
 <p align="center">
@@ -89,7 +87,6 @@ Este GitHub reúne meus projetos, estudos e um pouco da minha evolução como de
   <a href="https://www.linkedin.com/in/nicolejacquescs/">
     <img src="https://img.shields.io/badge/LinkedIn-B76E91?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <!-- Adicione aqui os botões de e-mail e portfólio com os endereços públicos confirmados. -->
 </p>
 
 ---
